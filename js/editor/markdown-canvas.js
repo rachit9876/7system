@@ -601,6 +601,7 @@ export const renderMarkdownText = (ctx, text, x, y) => {
             measureTable(ctx, part);
             const { colWidths, tableWidth, tableHeight } = part;
 
+            ctx.save();
             ctx.strokeStyle = getCachedVar('--node-border') || '#d1d5db';
             ctx.lineWidth = 1;
 
